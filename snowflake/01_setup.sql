@@ -1,0 +1,73 @@
+-- Snowflake setup template for the customer SCD Type 1 / Type 2 pipeline.
+-- TEMPLATE ONLY: these statements were not executed against a Snowflake account.
+-- Replace <YOUR_BUCKET> and <YOUR_STORAGE_INTEGRATION> before running; never
+-- place credentials, access keys or tokens in SQL files.
+
+CREATE DATABASE IF NOT EXISTS SCD_DEMO;
+CREATE SCHEMA IF NOT EXISTS SCD_DEMO.CUSTOMERS;
+
+CREATE OR REPLACE WAREHOUSE SCD_LOAD_WH
+  WITH WAREHOUSE_SIZE = 'XSMALL'
+  AUTO_SUSPEND = 60
+  AUTO_RESUME = TRUE
+  INITIALLY_SUSPENDED = TRUE;
+
+CREATE OR REPLACE FILE FORMAT SCD_DEMO.CUSTOMERS.CSV_FF
+  TYPE = CSV
+  FIELD_DELIMITER = ','
+  SKIP_HEADER = 1
+  TRIM_SPACE = TRUE
+  EMPTY_FIELD_AS_NULL = TRUE
+  ERROR_ON_COLUMN_COUNT_MISMATCH = TRUE;
+
+-- External stage backed by S3. The storage integration and bucket policy are
+-- provisioned outside this template with least-privilege access.
+CREATE OR REPLACE STAGE SCD_DEMO.CUSTOMERS.S3_STAGE
+  URL = 's3://<YOUR_BUCKET>/customers/'
+  STORAGE_INTEGRATION = <YOUR_STORAGE_INTEGRATION>
+  FILE_FORMAT = SCD_DEMO.CUSTOMERS.CSV_FF;
+
+CREATE OR REPLACE TABLE SCD_DEMO.CUSTOMERS.STAGING_CUSTOMERS (
+  CUSTOMER_ID VARCHAR(50) PRIMARY KEY,
+  FIRST_NAME  VARCHAR(100) NOT NULL,
+  LAST_NAME   VARCHAR(100) NOT NULL,
+  EMAIL       VARCHAR(320) NOT NULL,
+  STREET      VARCHAR(250) NOT NULL,
+  STATE       VARCHAR(100) NOT NULL,
+  COUNTRY     VARCHAR(100) NOT NULL,
+  BATCH_ID    VARCHAR(100) NOT NULL,
+  LOADED_AT   TIMESTAMP_NTZ NOT NULL
+);
+
+-- Snowpipe pattern for auto-ingest from S3. A notification integration and an
+-- S3 event notification must be configured separately; keep the pipe suspended
+-- until the stage and file format have been validated with COPY INTO.
+CREATE PIPE IF NOT EXISTS SCD_DEMO.CUSTOMERS.CUSTOMERS_PIPE
+  AUTO_INGEST = TRUE
+AS
+COPY INTO SCD_DEMO.CUSTOMERS.STAGING_CUSTOMERS
+  (CUSTOMER_ID, FIRST_NAME, LAST_NAME, EMAIL, STREET, STATE, COUNTRY, BATCH_ID, LOADED_AT)
+FROM (
+  SELECT
+    t.$1,
+    t.$2,
+    t.$3,
+    LOWER(t.$4),
+    t.$5,
+    t.$6,
+    t.$7,
+    METADATA$FILENAME,
+    TO_TIMESTAMP_NTZ(METADATA$START_SCAN_TIME)
+  FROM @SCD_DEMO.CUSTOMERS.S3_STAGE t
+)
+PATTERN = '.*customers_[0-9]{8}_[0-9]{6}\\.csv';
+
+-- Two independent streams on the same staging table: each consumer task owns
+-- one stream and advances its own offset when it commits.
+CREATE STREAM IF NOT EXISTS SCD_DEMO.CUSTOMERS.STAGING_STREAM_SCD1
+  ON TABLE SCD_DEMO.CUSTOMERS.STAGING_CUSTOMERS
+  APPEND_ONLY = FALSE;
+
+CREATE STREAM IF NOT EXISTS SCD_DEMO.CUSTOMERS.STAGING_STREAM_SCD2
+  ON TABLE SCD_DEMO.CUSTOMERS.STAGING_CUSTOMERS
+  APPEND_ONLY = FALSE;

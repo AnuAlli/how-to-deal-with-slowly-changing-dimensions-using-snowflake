@@ -1,0 +1,6 @@
+batch_id,batch_ts,input_rows,rejected_rows,duplicate_rows_removed,valid_unique_rows,stream_insert_events,stream_update_events,stream_delete_events,scd1_inserted,scd1_updated,scd1_unchanged,scd1_deleted,scd1_rows_after,scd2_new_customers,scd2_changed_customers,scd2_deleted_customers,scd2_unchanged,scd2_versions_created,scd2_versions_closed,scd2_total_rows,scd2_current_rows
+customers_20261215_090000.csv,2026-12-15T09:00:00Z,60,0,0,60,60,0,0,60,0,0,0,60,60,0,0,0,60,0,60,60
+customers_20261216_090000.csv,2026-12-16T09:00:00Z,66,0,0,66,6,9,0,6,9,0,0,66,6,9,0,0,15,9,75,66
+customers_20261217_090000.csv,2026-12-17T09:00:00Z,75,2,2,71,5,6,0,5,6,0,0,71,5,6,0,0,11,6,86,71
+customers_20261218_090000.csv,2026-12-18T09:00:00Z,75,0,1,74,3,6,0,3,6,0,0,74,3,6,0,0,9,6,95,74
+customers_20261219_090000.csv,2026-12-19T09:00:00Z,76,0,0,76,2,0,0,2,0,0,0,76,2,0,0,0,2,0,97,76

@@ -1,0 +1,3 @@
+batch_id,row_number,reason,raw_row
+customers_20261217_090000.csv,74,invalid email format,"{""country"": ""United Kingdom"", ""customer_id"": ""CUST-BAD1"", ""email"": ""not-an-email"", ""first_name"": ""Brittany"", ""last_name"": ""Callahan"", ""state"": ""New Jersey"", ""street"": ""2778 Mark Pass Apt. 643""}"
+customers_20261217_090000.csv,75,empty required field(s): customer_id,"{""country"": ""United Kingdom"", ""customer_id"": """", ""email"": ""ryandavis@example.net"", ""first_name"": ""Stephanie"", ""last_name"": ""Ward"", ""state"": ""Colorado"", ""street"": ""00691 Tammy Mills Suite 817""}"

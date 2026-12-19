@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.log
+*.tmp
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
+data/processed/

@@ -1,0 +1,61 @@
+customer_id,first_name,last_name,email,street,state,country
+CUST-0001,Brittany,Callahan,amber92@example.org,2778 Mark Pass Apt. 643,New Jersey,United Kingdom
+CUST-0002,Stephanie,Ward,halljeffrey@example.net,00691 Tammy Mills Suite 817,Colorado,United Kingdom
+CUST-0003,Christine,Stewart,stephen02@example.net,00910 Gonzalez Mountains,Maryland,Germany
+CUST-0004,Anthony,Larson,patricia07@example.net,611 Gary Valleys,Mississippi,United Kingdom
+CUST-0005,Susan,Black,autumnhicks@example.org,594 Ronnie Trace Apt. 959,California,Germany
+CUST-0006,Brenda,Cervantes,moyerlinda@example.com,353 Thompson Canyon Suite 388,Wyoming,United Kingdom
+CUST-0007,Scott,Smith,adamsnicole@example.org,89387 Carla Estate,North Dakota,India
+CUST-0008,Jamie,Gallagher,qdavis@example.net,03939 Tanya Prairie Suite 427,Connecticut,Germany
+CUST-0009,Veronica,Huynh,pvega@example.com,437 Thomas Canyon,South Carolina,Canada
+CUST-0010,Wendy,Jimenez,barnettmark@example.net,000 Lisa Divide Suite 425,Utah,Germany
+CUST-0011,Kurt,Martinez,sean66@example.net,08421 Jackson Plains Apt. 942,Minnesota,United Kingdom
+CUST-0012,Joshua,Bailey,michelle41@example.com,286 Tyler Points Suite 544,Illinois,United Kingdom
+CUST-0013,Rachel,Welch,vanessa10@example.com,61255 Zachary Pines,Illinois,Germany
+CUST-0014,David,Henderson,manuelbishop@example.org,437 Scott Crossroad Apt. 477,Nebraska,Germany
+CUST-0015,Melissa,Meyer,espears@example.net,0502 Samuel Fields,Mississippi,Germany
+CUST-0016,Stephen,Rivas,richardsimpson@example.net,2385 Patricia Glens,Connecticut,United States
+CUST-0017,Sarah,Cunningham,yheath@example.org,96081 Hunt Junctions,Alaska,United Kingdom
+CUST-0018,David,Garcia,emma81@example.com,787 Earl Point Apt. 879,Florida,India
+CUST-0019,Anna,Garcia,davidfuller@example.com,115 Jonathan Highway Apt. 569,Oklahoma,India
+CUST-0020,Brian,Powers,halljane@example.com,9534 West Neck,Arizona,United Kingdom
+CUST-0021,Michael,Smith,chanjoseph@example.org,9532 Samuel Ranch Apt. 629,Alabama,United States
+CUST-0022,Brian,Crawford,staceymyers@example.com,336 Tyler Shoals,Nevada,Canada
+CUST-0023,Miranda,Osborne,barbaraobrien@example.com,49932 Oconnell Wall,Virginia,Canada
+CUST-0024,Hannah,Chavez,emma86@example.org,5754 Gary Street,New Jersey,United Kingdom
+CUST-0025,Amy,Barber,jacobcosta@example.org,0800 Jones Manors Apt. 794,Delaware,Canada
+CUST-0026,Susan,Robinson,elaine81@example.com,9596 Michelle Port Suite 417,Washington,Germany
+CUST-0027,Mason,Stephens,blakeamy@example.org,9117 Boyd Viaduct,Missouri,India
+CUST-0028,Anita,Camacho,carolyn99@example.com,76181 Scott Expressway,Hawaii,Canada
+CUST-0029,Angela,Taylor,briankline@example.org,009 Gregory Island Apt. 878,Kansas,United States
+CUST-0030,Bruce,Baker,sodom@example.org,572 Melton Oval Suite 044,Oklahoma,United Kingdom
+CUST-0031,Megan,Whitehead,aford@example.org,4804 Kerr Parks,Rhode Island,India
+CUST-0032,Brent,Garcia,kennedyhannah@example.org,96314 Kaiser Isle Suite 175,Missouri,Canada
+CUST-0033,Luis,Sanchez,james15@example.com,47403 Michael Cliff Suite 589,Minnesota,Canada
+CUST-0034,Kathleen,Myers,michael68@example.net,1181 Kari Views Suite 720,Maryland,United Kingdom
+CUST-0035,John,Thompson,tina15@example.net,25220 Stacy Springs,Maine,Germany
+CUST-0036,Chelsea,Williams,stacybarron@example.org,5781 Donald Inlet,Rhode Island,Canada
+CUST-0037,Sylvia,Kim,xgibson@example.com,39867 Michaela Knolls Suite 123,Hawaii,Canada
+CUST-0038,Stephanie,Stewart,morrisbrad@example.com,076 Fuller Common Apt. 749,Kentucky,Germany
+CUST-0039,Michelle,Hawkins,justingilbert@example.net,959 Vargas Causeway Suite 511,Pennsylvania,India
+CUST-0040,Karen,Martin,friedmandale@example.org,5572 Yoder Circle Suite 945,South Dakota,United Kingdom
+CUST-0041,Stephanie,Hartman,dawn46@example.com,7321 Chad Cliff Suite 099,Illinois,India
+CUST-0042,Benjamin,Mitchell,davidcooper@example.org,55170 Cassie Fork Suite 498,South Dakota,United Kingdom
+CUST-0043,Juan,Norris,cookkatherine@example.net,979 Golden Ridge,Michigan,Germany
+CUST-0044,Robert,Ross,awillis@example.net,490 Pamela Turnpike Apt. 566,North Dakota,Germany
+CUST-0045,Yolanda,Parker,markrodriguez@example.net,98741 Michael Cliff,Ohio,United States
+CUST-0046,Jeffrey,Thomas,jesusjohnson@example.com,8914 Johnson Cliffs Apt. 533,Texas,Canada
+CUST-0047,Tiffany,Long,ramirezmark@example.net,153 Mccarthy Lake,Ohio,United States
+CUST-0048,Kelsey,Stewart,lisadeleon@example.org,851 Lawson Port,Louisiana,United States
+CUST-0049,Philip,Jackson,opruitt@example.com,506 Clifford Flat Suite 716,South Carolina,United States
+CUST-0050,Rebekah,Wright,lopezkeith@example.org,68860 Wolf Meadows,Montana,Germany
+CUST-0051,Michael,Rivera,gregorygonzalez@example.org,434 Kristin Crossing Suite 153,Pennsylvania,United Kingdom
+CUST-0052,Kenneth,Clark,housealexandra@example.com,964 Hebert Gardens,North Carolina,Canada
+CUST-0053,Stacy,Rodriguez,zhudson@example.org,2934 Lewis Ramp Apt. 474,Delaware,India
+CUST-0054,Alisha,Rose,adam75@example.com,84504 Boyd Track Suite 962,California,United Kingdom
+CUST-0055,Robin,Smith,reynoldsmatthew@example.org,9113 Tiffany Lodge,Virginia,Germany
+CUST-0056,Jason,Alvarez,dawn62@example.com,8089 Andrew Locks Apt. 285,Ohio,India
+CUST-0057,Jessica,Henderson,scott06@example.com,410 Barajas Trace Suite 696,Massachusetts,Germany
+CUST-0058,Amanda,Johnston,juan85@example.net,49094 Sandra Prairie,North Dakota,United States
+CUST-0059,Sarah,Higgins,lisa47@example.com,831 Nathan Camp,Kansas,United States
+CUST-0060,Robin,Nichols,jessicaadams@example.net,3789 Jones Neck Apt. 002,Virginia,Canada
